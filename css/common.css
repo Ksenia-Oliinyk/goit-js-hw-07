@@ -14,5 +14,19 @@ body {
   line-height: 1.5;
 }
 
+ul,
+ol {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+}
+
 .gallery-item {
+  width: calc((100% - 24px * 2) / 3);
+  height: 300px;
 }
