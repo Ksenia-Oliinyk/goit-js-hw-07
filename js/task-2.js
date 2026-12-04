@@ -28,6 +28,7 @@ const images = [
 ];
 
 const gallery = document.querySelector('.gallery');
+const items = [];
 
 for (const image of images) {
   const item = document.createElement('li');
@@ -39,6 +40,6 @@ for (const image of images) {
   img.alt = image.alt;
 
   item.append(img);
-
-  gallery.append(item);
+  items.push(item);
 }
+gallery.append(...items);

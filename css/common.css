@@ -24,9 +24,16 @@ ol {
 .gallery {
   display: flex;
   flex-wrap: wrap;
+  gap: 48px 24px;
 }
 
 .gallery-item {
   width: calc((100% - 24px * 2) / 3);
+}
+
+.gallery-img {
+  display: block;
+  width: 100%;
   height: 300px;
+  object-fit: cover;
 }
