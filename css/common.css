@@ -37,3 +37,8 @@ ol {
   height: 300px;
   object-fit: cover;
 }
+
+#name-input {
+  width: 360px;
+  height: 40px;
+}
